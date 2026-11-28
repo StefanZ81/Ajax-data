@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-11-28T18:00:46.422888+00:00",
+  "bijgewerkt_op": "2026-11-28T20:00:52.365090+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -492,10 +492,10 @@
     {
       "positie": 1,
       "team": "PSV",
-      "punten": 30,
+      "punten": 32,
       "gespeeld": 14,
-      "winst": 9,
-      "gelijk": 3,
+      "winst": 10,
+      "gelijk": 2,
       "verlies": 2
     },
     {
@@ -555,20 +555,20 @@
     {
       "positie": 8,
       "team": "SC Cambuur-Leeuwarden",
-      "punten": 18,
-      "gespeeld": 13,
+      "punten": 19,
+      "gespeeld": 14,
       "winst": 5,
-      "gelijk": 3,
+      "gelijk": 4,
       "verlies": 5
     },
     {
       "positie": 9,
       "team": "Go Ahead Eagles",
-      "punten": 18,
+      "punten": 17,
       "gespeeld": 14,
       "winst": 4,
-      "gelijk": 6,
-      "verlies": 4
+      "gelijk": 5,
+      "verlies": 5
     },
     {
       "positie": 10,
@@ -609,10 +609,10 @@
     {
       "positie": 14,
       "team": "Sparta Rotterdam",
-      "punten": 12,
-      "gespeeld": 13,
+      "punten": 13,
+      "gespeeld": 14,
       "winst": 3,
-      "gelijk": 3,
+      "gelijk": 4,
       "verlies": 7
     },
     {
@@ -652,5 +652,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-11-28T18:00:46.422878+00:00"
+  "stand_bijgewerkt_op": "2026-11-28T20:00:52.365079+00:00"
 }

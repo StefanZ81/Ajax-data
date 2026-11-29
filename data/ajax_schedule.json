@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-11-29T15:45:28.152326+00:00",
+  "bijgewerkt_op": "2026-11-29T17:50:29.105898+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -524,7 +524,7 @@
     },
     {
       "positie": 4,
-      "team": "SC Heerenveen",
+      "team": "AZ",
       "punten": 27,
       "gespeeld": 14,
       "winst": 8,
@@ -533,21 +533,21 @@
     },
     {
       "positie": 5,
+      "team": "SC Heerenveen",
+      "punten": 27,
+      "gespeeld": 14,
+      "winst": 8,
+      "gelijk": 3,
+      "verlies": 3
+    },
+    {
+      "positie": 6,
       "team": "Feyenoord Rotterdam",
       "punten": 26,
       "gespeeld": 14,
       "winst": 7,
       "gelijk": 5,
       "verlies": 2
-    },
-    {
-      "positie": 6,
-      "team": "AZ",
-      "punten": 26,
-      "gespeeld": 13,
-      "winst": 8,
-      "gelijk": 2,
-      "verlies": 3
     },
     {
       "positie": 7,
@@ -597,10 +597,10 @@
     {
       "positie": 12,
       "team": "PEC Zwolle",
-      "punten": 15,
-      "gespeeld": 13,
+      "punten": 16,
+      "gespeeld": 14,
       "winst": 4,
-      "gelijk": 3,
+      "gelijk": 4,
       "verlies": 6
     },
     {
@@ -658,5 +658,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-11-29T15:45:28.152314+00:00"
+  "stand_bijgewerkt_op": "2026-11-29T17:50:29.105888+00:00"
 }

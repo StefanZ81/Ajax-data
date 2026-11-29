@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-11-29T14:35:29.316055+00:00",
+  "bijgewerkt_op": "2026-11-29T14:40:30.043827+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -244,7 +244,10 @@
       "uit": "AFC Ajax",
       "kickoff": "2026-11-29T13:30:00+00:00",
       "status": "live",
-      "rust": null,
+      "rust": {
+        "thuis": 1,
+        "uit": 1
+      },
       "eind": {
         "thuis": 1,
         "uit": 1

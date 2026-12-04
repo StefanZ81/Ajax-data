@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-04T18:15:35.278257+00:00",
+  "bijgewerkt_op": "2026-12-04T20:20:33.195706+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -560,6 +560,15 @@
     },
     {
       "positie": 8,
+      "team": "FC Groningen",
+      "punten": 19,
+      "gespeeld": 15,
+      "winst": 5,
+      "gelijk": 4,
+      "verlies": 6
+    },
+    {
+      "positie": 9,
       "team": "SC Cambuur-Leeuwarden",
       "punten": 19,
       "gespeeld": 14,
@@ -568,7 +577,7 @@
       "verlies": 5
     },
     {
-      "positie": 9,
+      "positie": 10,
       "team": "Go Ahead Eagles",
       "punten": 17,
       "gespeeld": 14,
@@ -577,22 +586,13 @@
       "verlies": 5
     },
     {
-      "positie": 10,
+      "positie": 11,
       "team": "SBV Excelsior",
       "punten": 17,
       "gespeeld": 14,
       "winst": 5,
       "gelijk": 2,
       "verlies": 7
-    },
-    {
-      "positie": 11,
-      "team": "FC Groningen",
-      "punten": 16,
-      "gespeeld": 14,
-      "winst": 4,
-      "gelijk": 4,
-      "verlies": 6
     },
     {
       "positie": 12,
@@ -634,10 +634,10 @@
       "positie": 16,
       "team": "Telstar 1963",
       "punten": 10,
-      "gespeeld": 14,
+      "gespeeld": 15,
       "winst": 2,
       "gelijk": 4,
-      "verlies": 8
+      "verlies": 9
     },
     {
       "positie": 17,
@@ -658,5 +658,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-04T18:15:35.278246+00:00"
+  "stand_bijgewerkt_op": "2026-12-04T20:20:33.195696+00:00"
 }

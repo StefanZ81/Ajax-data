@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-05T14:55:23.146240+00:00",
+  "bijgewerkt_op": "2026-12-05T17:00:46.408359+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -544,10 +544,10 @@
       "positie": 6,
       "team": "Feyenoord Rotterdam",
       "punten": 26,
-      "gespeeld": 14,
+      "gespeeld": 15,
       "winst": 7,
       "gelijk": 5,
-      "verlies": 2
+      "verlies": 3
     },
     {
       "positie": 7,
@@ -651,12 +651,12 @@
     {
       "positie": 18,
       "team": "Willem II Tilburg",
-      "punten": 4,
-      "gespeeld": 14,
-      "winst": 0,
+      "punten": 7,
+      "gespeeld": 15,
+      "winst": 1,
       "gelijk": 4,
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-05T14:55:23.146229+00:00"
+  "stand_bijgewerkt_op": "2026-12-05T17:00:46.408351+00:00"
 }

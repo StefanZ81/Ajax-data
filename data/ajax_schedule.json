@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-05T19:00:47.427036+00:00",
+  "bijgewerkt_op": "2026-12-05T21:05:22.466400+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -498,9 +498,9 @@
     {
       "positie": 1,
       "team": "PSV",
-      "punten": 32,
-      "gespeeld": 14,
-      "winst": 10,
+      "punten": 35,
+      "gespeeld": 15,
+      "winst": 11,
       "gelijk": 2,
       "verlies": 2
     },
@@ -526,10 +526,10 @@
       "positie": 4,
       "team": "AZ",
       "punten": 27,
-      "gespeeld": 14,
+      "gespeeld": 15,
       "winst": 8,
       "gelijk": 3,
-      "verlies": 3
+      "verlies": 4
     },
     {
       "positie": 5,
@@ -552,10 +552,10 @@
     {
       "positie": 7,
       "team": "Fortuna Sittard",
-      "punten": 23,
-      "gespeeld": 14,
+      "punten": 24,
+      "gespeeld": 15,
       "winst": 6,
-      "gelijk": 5,
+      "gelijk": 6,
       "verlies": 3
     },
     {
@@ -596,21 +596,21 @@
     },
     {
       "positie": 12,
+      "team": "PEC Zwolle",
+      "punten": 17,
+      "gespeeld": 15,
+      "winst": 4,
+      "gelijk": 5,
+      "verlies": 6
+    },
+    {
+      "positie": 13,
       "team": "SBV Excelsior",
       "punten": 17,
       "gespeeld": 14,
       "winst": 5,
       "gelijk": 2,
       "verlies": 7
-    },
-    {
-      "positie": 13,
-      "team": "PEC Zwolle",
-      "punten": 16,
-      "gespeeld": 14,
-      "winst": 4,
-      "gelijk": 4,
-      "verlies": 6
     },
     {
       "positie": 14,
@@ -658,5 +658,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-05T19:00:47.427027+00:00"
+  "stand_bijgewerkt_op": "2026-12-05T21:05:22.466391+00:00"
 }

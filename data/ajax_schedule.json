@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-05T17:00:46.408359+00:00",
+  "bijgewerkt_op": "2026-12-05T19:00:47.427036+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -578,6 +578,15 @@
     },
     {
       "positie": 10,
+      "team": "NEC",
+      "punten": 17,
+      "gespeeld": 15,
+      "winst": 4,
+      "gelijk": 5,
+      "verlies": 6
+    },
+    {
+      "positie": 11,
       "team": "Go Ahead Eagles",
       "punten": 17,
       "gespeeld": 14,
@@ -586,7 +595,7 @@
       "verlies": 5
     },
     {
-      "positie": 11,
+      "positie": 12,
       "team": "SBV Excelsior",
       "punten": 17,
       "gespeeld": 14,
@@ -595,7 +604,7 @@
       "verlies": 7
     },
     {
-      "positie": 12,
+      "positie": 13,
       "team": "PEC Zwolle",
       "punten": 16,
       "gespeeld": 14,
@@ -604,7 +613,7 @@
       "verlies": 6
     },
     {
-      "positie": 13,
+      "positie": 14,
       "team": "FC Utrecht",
       "punten": 15,
       "gespeeld": 14,
@@ -613,22 +622,13 @@
       "verlies": 7
     },
     {
-      "positie": 14,
-      "team": "NEC",
-      "punten": 14,
-      "gespeeld": 14,
-      "winst": 3,
-      "gelijk": 5,
-      "verlies": 6
-    },
-    {
       "positie": 15,
       "team": "Sparta Rotterdam",
       "punten": 13,
-      "gespeeld": 14,
+      "gespeeld": 15,
       "winst": 3,
       "gelijk": 4,
-      "verlies": 7
+      "verlies": 8
     },
     {
       "positie": 16,
@@ -658,5 +658,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-05T17:00:46.408351+00:00"
+  "stand_bijgewerkt_op": "2026-12-05T19:00:47.427027+00:00"
 }

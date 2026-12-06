@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-06T14:20:29.202333+00:00",
+  "bijgewerkt_op": "2026-12-06T14:25:28.147874+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -264,7 +264,7 @@
       "status": "live",
       "rust": null,
       "eind": {
-        "thuis": 1,
+        "thuis": 2,
         "uit": 0
       }
     },

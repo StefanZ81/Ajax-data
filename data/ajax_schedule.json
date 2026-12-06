@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-06T15:30:36.719553+00:00",
+  "bijgewerkt_op": "2026-12-06T15:35:20.575683+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -522,11 +522,11 @@
     {
       "positie": 3,
       "team": "FC Twente '65",
-      "punten": 31,
+      "punten": 30,
       "gespeeld": 15,
       "winst": 9,
-      "gelijk": 4,
-      "verlies": 2
+      "gelijk": 3,
+      "verlies": 3
     },
     {
       "positie": 4,
@@ -566,21 +566,21 @@
     },
     {
       "positie": 8,
+      "team": "Go Ahead Eagles",
+      "punten": 20,
+      "gespeeld": 15,
+      "winst": 5,
+      "gelijk": 5,
+      "verlies": 5
+    },
+    {
+      "positie": 9,
       "team": "SC Cambuur-Leeuwarden",
       "punten": 19,
       "gespeeld": 15,
       "winst": 5,
       "gelijk": 4,
       "verlies": 6
-    },
-    {
-      "positie": 9,
-      "team": "Go Ahead Eagles",
-      "punten": 18,
-      "gespeeld": 15,
-      "winst": 4,
-      "gelijk": 6,
-      "verlies": 5
     },
     {
       "positie": 10,
@@ -664,5 +664,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-06T15:30:36.719533+00:00"
+  "stand_bijgewerkt_op": "2026-12-06T15:35:20.575674+00:00"
 }

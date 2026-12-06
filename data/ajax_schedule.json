@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-06T15:15:27.528881+00:00",
+  "bijgewerkt_op": "2026-12-06T15:20:30.417858+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -261,9 +261,15 @@
       "thuis": "AFC Ajax",
       "uit": "FC Utrecht",
       "kickoff": "2026-12-06T13:30:00+00:00",
-      "status": "gepland",
-      "rust": null,
-      "eind": null
+      "status": "live",
+      "rust": {
+        "thuis": 2,
+        "uit": 0
+      },
+      "eind": {
+        "thuis": 4,
+        "uit": 0
+      }
     },
     {
       "id": 558801,

@@ -1,21 +1,6 @@
 {
   "wedstrijden": [
     {
-      "dag": 6,
-      "maand": 12,
-      "tegenstander": "Utrecht",
-      "zenders": [
-        {
-          "naam": "ESPN Extra",
-          "logo": "https://sport-tv-gids.nl/sportzender/espn-extra-live-op-tv-zender-nederland.png"
-        },
-        {
-          "naam": "ESPN 3",
-          "logo": "https://sport-tv-gids.nl/sportzender/espn-3-live-op-tv-zender-nederland.png"
-        }
-      ]
-    },
-    {
       "dag": 10,
       "maand": 12,
       "tegenstander": "St. Truiden",
@@ -40,11 +25,11 @@
     {
       "dag": 13,
       "maand": 12,
-      "tegenstander": "Fc Utrecht",
+      "tegenstander": "Sc Cambuur",
       "zenders": [
         {
-          "naam": "ESPN 3",
-          "logo": "https://sport-tv-gids.nl/sportzender/espn-3-sm-live-op-tv-zender-nederland.png"
+          "naam": "ESPN 1",
+          "logo": "https://sport-tv-gids.nl/sportzender/espn-1-sm-live-op-tv-zender-nederland.png"
         },
         {
           "naam": "ESPN Extra",

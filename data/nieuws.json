@@ -1,6 +1,11 @@
 {
-  "bijgewerkt_op": "2026-12-09T14:00:49.872230+00:00",
+  "bijgewerkt_op": "2026-12-09T14:30:40.606961+00:00",
   "artikelen": [
+    {
+      "titel": "Ajax maakt wedstrijdselectie bekend: Berghuis en vier anderen ontbreken",
+      "link": "https://www.voetbalprimeur.nl/nieuws/2168224/ajax-zonder-steven-berghuis-en-marcos-leonardo-naar-stvv.html",
+      "gepubliceerd_op": "2026-12-09T14:12:00+00:00"
+    },
     {
       "titel": "'Barcelona houdt Ajax-parel in de gaten, aflopend contract biedt hoop op transfer'",
       "link": "https://www.voetbalprimeur.nl/nieuws/2168197/fc-barcelona-houdt-situatie-rayane-bounida-ajax-in-de-gaten-en-ziet-kansen.html",
@@ -20,11 +25,6 @@
       "titel": "Ajax treft 'verrassing' in Conference League: 'Laten zich niet zomaar wegzetten'",
       "link": "https://www.voetbalprimeur.nl/nieuws/2167421/belgische-blik-op-stvv-aanstaand-conference-league-tegenstander-van-ajax.html",
       "gepubliceerd_op": "2026-12-09T11:00:00+00:00"
-    },
-    {
-      "titel": "STVV-trainer pikt er één naam uit bij Ajax: 'Jongen met ongelofelijk veel talent'",
-      "link": "https://www.voetbalprimeur.nl/nieuws/2168067/stvv-trainer-jonas-de-roeck-prijst-ajax-talent-rayane-bounida.html",
-      "gepubliceerd_op": "2026-12-09T10:07:27+00:00"
     }
   ]
 }

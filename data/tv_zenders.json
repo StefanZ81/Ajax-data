@@ -1,7 +1,7 @@
 {
   "wedstrijden": [
     {
-      "dag": 10,
+      "dag": 11,
       "maand": 12,
       "tegenstander": "St. Truiden",
       "zenders": [
@@ -15,17 +15,6 @@
       "dag": 17,
       "maand": 12,
       "tegenstander": "Getafe",
-      "zenders": [
-        {
-          "naam": "Ziggo Sport 1",
-          "logo": "/static/zenders/ziggo-sport-1.jpg"
-        }
-      ]
-    },
-    {
-      "dag": 10,
-      "maand": 12,
-      "tegenstander": "Stvv",
       "zenders": [
         {
           "naam": "Ziggo Sport 1",

@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-12T17:35:21.580002+00:00",
+  "bijgewerkt_op": "2026-12-12T19:35:27.469473+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -512,6 +512,15 @@
     },
     {
       "positie": 2,
+      "team": "SC Heerenveen",
+      "punten": 33,
+      "gespeeld": 16,
+      "winst": 10,
+      "gelijk": 3,
+      "verlies": 3
+    },
+    {
+      "positie": 3,
       "team": "AFC Ajax",
       "punten": 32,
       "gespeeld": 15,
@@ -520,17 +529,8 @@
       "verlies": 1
     },
     {
-      "positie": 3,
-      "team": "FC Twente '65",
-      "punten": 30,
-      "gespeeld": 15,
-      "winst": 9,
-      "gelijk": 3,
-      "verlies": 3
-    },
-    {
       "positie": 4,
-      "team": "SC Heerenveen",
+      "team": "FC Twente '65",
       "punten": 30,
       "gespeeld": 15,
       "winst": 9,
@@ -568,10 +568,10 @@
       "positie": 8,
       "team": "Go Ahead Eagles",
       "punten": 20,
-      "gespeeld": 15,
+      "gespeeld": 16,
       "winst": 5,
       "gelijk": 5,
-      "verlies": 5
+      "verlies": 6
     },
     {
       "positie": 9,
@@ -664,5 +664,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-12T17:35:21.579994+00:00"
+  "stand_bijgewerkt_op": "2026-12-12T19:35:27.469464+00:00"
 }

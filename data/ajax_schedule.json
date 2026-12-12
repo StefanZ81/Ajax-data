@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-12T15:35:18.635468+00:00",
+  "bijgewerkt_op": "2026-12-12T17:35:21.580002+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -558,11 +558,11 @@
     {
       "positie": 7,
       "team": "Fortuna Sittard",
-      "punten": 25,
+      "punten": 24,
       "gespeeld": 16,
       "winst": 6,
-      "gelijk": 7,
-      "verlies": 3
+      "gelijk": 6,
+      "verlies": 4
     },
     {
       "positie": 8,
@@ -584,6 +584,15 @@
     },
     {
       "positie": 10,
+      "team": "FC Utrecht",
+      "punten": 18,
+      "gespeeld": 16,
+      "winst": 5,
+      "gelijk": 3,
+      "verlies": 8
+    },
+    {
+      "positie": 11,
       "team": "FC Groningen",
       "punten": 17,
       "gespeeld": 15,
@@ -592,7 +601,7 @@
       "verlies": 6
     },
     {
-      "positie": 11,
+      "positie": 12,
       "team": "NEC",
       "punten": 17,
       "gespeeld": 15,
@@ -601,7 +610,7 @@
       "verlies": 6
     },
     {
-      "positie": 12,
+      "positie": 13,
       "team": "PEC Zwolle",
       "punten": 17,
       "gespeeld": 15,
@@ -610,22 +619,13 @@
       "verlies": 6
     },
     {
-      "positie": 13,
+      "positie": 14,
       "team": "SBV Excelsior",
       "punten": 17,
       "gespeeld": 14,
       "winst": 5,
       "gelijk": 2,
       "verlies": 7
-    },
-    {
-      "positie": 14,
-      "team": "FC Utrecht",
-      "punten": 16,
-      "gespeeld": 16,
-      "winst": 4,
-      "gelijk": 4,
-      "verlies": 8
     },
     {
       "positie": 15,
@@ -664,5 +664,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-12T15:35:18.635456+00:00"
+  "stand_bijgewerkt_op": "2026-12-12T17:35:21.579994+00:00"
 }

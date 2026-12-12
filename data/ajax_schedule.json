@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-12T19:35:27.469473+00:00",
+  "bijgewerkt_op": "2026-12-12T21:40:24.703621+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -566,6 +566,15 @@
     },
     {
       "positie": 8,
+      "team": "SBV Excelsior",
+      "punten": 20,
+      "gespeeld": 15,
+      "winst": 6,
+      "gelijk": 2,
+      "verlies": 7
+    },
+    {
+      "positie": 9,
       "team": "Go Ahead Eagles",
       "punten": 20,
       "gespeeld": 16,
@@ -574,7 +583,7 @@
       "verlies": 6
     },
     {
-      "positie": 9,
+      "positie": 10,
       "team": "SC Cambuur-Leeuwarden",
       "punten": 19,
       "gespeeld": 15,
@@ -583,7 +592,7 @@
       "verlies": 6
     },
     {
-      "positie": 10,
+      "positie": 11,
       "team": "FC Utrecht",
       "punten": 18,
       "gespeeld": 16,
@@ -592,7 +601,7 @@
       "verlies": 8
     },
     {
-      "positie": 11,
+      "positie": 12,
       "team": "FC Groningen",
       "punten": 17,
       "gespeeld": 15,
@@ -601,7 +610,7 @@
       "verlies": 6
     },
     {
-      "positie": 12,
+      "positie": 13,
       "team": "NEC",
       "punten": 17,
       "gespeeld": 15,
@@ -610,21 +619,12 @@
       "verlies": 6
     },
     {
-      "positie": 13,
+      "positie": 14,
       "team": "PEC Zwolle",
       "punten": 17,
-      "gespeeld": 15,
+      "gespeeld": 16,
       "winst": 4,
       "gelijk": 5,
-      "verlies": 6
-    },
-    {
-      "positie": 14,
-      "team": "SBV Excelsior",
-      "punten": 17,
-      "gespeeld": 14,
-      "winst": 5,
-      "gelijk": 2,
       "verlies": 7
     },
     {
@@ -664,5 +664,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-12T19:35:27.469464+00:00"
+  "stand_bijgewerkt_op": "2026-12-12T21:40:24.703613+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-13T14:10:25.052135+00:00",
+  "bijgewerkt_op": "2026-12-13T16:15:29.410113+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -540,10 +540,10 @@
     {
       "positie": 5,
       "team": "AZ",
-      "punten": 27,
-      "gespeeld": 15,
+      "punten": 28,
+      "gespeeld": 16,
       "winst": 8,
-      "gelijk": 3,
+      "gelijk": 4,
       "verlies": 4
     },
     {
@@ -602,21 +602,21 @@
     },
     {
       "positie": 12,
+      "team": "NEC",
+      "punten": 18,
+      "gespeeld": 16,
+      "winst": 4,
+      "gelijk": 6,
+      "verlies": 6
+    },
+    {
+      "positie": 13,
       "team": "FC Utrecht",
       "punten": 18,
       "gespeeld": 16,
       "winst": 5,
       "gelijk": 3,
       "verlies": 8
-    },
-    {
-      "positie": 13,
-      "team": "NEC",
-      "punten": 17,
-      "gespeeld": 15,
-      "winst": 4,
-      "gelijk": 5,
-      "verlies": 6
     },
     {
       "positie": 14,
@@ -664,5 +664,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-13T14:10:25.052127+00:00"
+  "stand_bijgewerkt_op": "2026-12-13T16:15:29.410105+00:00"
 }

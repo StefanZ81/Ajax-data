@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-13T16:15:29.410113+00:00",
+  "bijgewerkt_op": "2026-12-13T18:20:24.598676+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -540,11 +540,11 @@
     {
       "positie": 5,
       "team": "AZ",
-      "punten": 28,
+      "punten": 27,
       "gespeeld": 16,
       "winst": 8,
-      "gelijk": 4,
-      "verlies": 4
+      "gelijk": 3,
+      "verlies": 5
     },
     {
       "positie": 6,
@@ -575,6 +575,15 @@
     },
     {
       "positie": 9,
+      "team": "NEC",
+      "punten": 20,
+      "gespeeld": 16,
+      "winst": 5,
+      "gelijk": 5,
+      "verlies": 6
+    },
+    {
+      "positie": 10,
       "team": "SBV Excelsior",
       "punten": 20,
       "gespeeld": 15,
@@ -583,7 +592,7 @@
       "verlies": 7
     },
     {
-      "positie": 10,
+      "positie": 11,
       "team": "Go Ahead Eagles",
       "punten": 20,
       "gespeeld": 16,
@@ -592,21 +601,12 @@
       "verlies": 6
     },
     {
-      "positie": 11,
+      "positie": 12,
       "team": "SC Cambuur-Leeuwarden",
       "punten": 19,
       "gespeeld": 15,
       "winst": 5,
       "gelijk": 4,
-      "verlies": 6
-    },
-    {
-      "positie": 12,
-      "team": "NEC",
-      "punten": 18,
-      "gespeeld": 16,
-      "winst": 4,
-      "gelijk": 6,
       "verlies": 6
     },
     {
@@ -664,5 +664,5 @@
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-13T16:15:29.410105+00:00"
+  "stand_bijgewerkt_op": "2026-12-13T18:20:24.598667+00:00"
 }

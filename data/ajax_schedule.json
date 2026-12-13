@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-13T19:35:19.397500+00:00",
+  "bijgewerkt_op": "2026-12-13T19:40:25.011198+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -279,12 +279,9 @@
       "thuis": "AFC Ajax",
       "uit": "SC Cambuur-Leeuwarden",
       "kickoff": "2026-12-13T19:00:00+00:00",
-      "status": "live",
+      "status": "gepland",
       "rust": null,
-      "eind": {
-        "thuis": 1,
-        "uit": 0
-      }
+      "eind": null
     },
     {
       "id": 558796,

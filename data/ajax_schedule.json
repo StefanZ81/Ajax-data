@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-13T12:05:21.432245+00:00",
+  "bijgewerkt_op": "2026-12-13T14:10:25.052135+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -550,10 +550,10 @@
       "positie": 6,
       "team": "Feyenoord Rotterdam",
       "punten": 26,
-      "gespeeld": 15,
+      "gespeeld": 16,
       "winst": 7,
       "gelijk": 5,
-      "verlies": 3
+      "verlies": 4
     },
     {
       "positie": 7,
@@ -566,6 +566,15 @@
     },
     {
       "positie": 8,
+      "team": "FC Groningen",
+      "punten": 20,
+      "gespeeld": 16,
+      "winst": 5,
+      "gelijk": 5,
+      "verlies": 6
+    },
+    {
+      "positie": 9,
       "team": "SBV Excelsior",
       "punten": 20,
       "gespeeld": 15,
@@ -574,7 +583,7 @@
       "verlies": 7
     },
     {
-      "positie": 9,
+      "positie": 10,
       "team": "Go Ahead Eagles",
       "punten": 20,
       "gespeeld": 16,
@@ -583,7 +592,7 @@
       "verlies": 6
     },
     {
-      "positie": 10,
+      "positie": 11,
       "team": "SC Cambuur-Leeuwarden",
       "punten": 19,
       "gespeeld": 15,
@@ -592,22 +601,13 @@
       "verlies": 6
     },
     {
-      "positie": 11,
+      "positie": 12,
       "team": "FC Utrecht",
       "punten": 18,
       "gespeeld": 16,
       "winst": 5,
       "gelijk": 3,
       "verlies": 8
-    },
-    {
-      "positie": 12,
-      "team": "FC Groningen",
-      "punten": 17,
-      "gespeeld": 15,
-      "winst": 4,
-      "gelijk": 5,
-      "verlies": 6
     },
     {
       "positie": 13,
@@ -648,21 +648,21 @@
     {
       "positie": 17,
       "team": "ADO Den Haag",
-      "punten": 9,
-      "gespeeld": 14,
+      "punten": 10,
+      "gespeeld": 15,
       "winst": 2,
-      "gelijk": 3,
+      "gelijk": 4,
       "verlies": 9
     },
     {
       "positie": 18,
       "team": "Willem II Tilburg",
-      "punten": 7,
-      "gespeeld": 15,
+      "punten": 8,
+      "gespeeld": 16,
       "winst": 1,
-      "gelijk": 4,
+      "gelijk": 5,
       "verlies": 10
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-13T12:05:21.432236+00:00"
+  "stand_bijgewerkt_op": "2026-12-13T14:10:25.052127+00:00"
 }

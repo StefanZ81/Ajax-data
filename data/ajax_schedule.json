@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-18T17:55:26.615556+00:00",
+  "bijgewerkt_op": "2026-12-18T20:05:25.515466+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -635,21 +635,21 @@
     },
     {
       "positie": 15,
+      "team": "Telstar 1963",
+      "punten": 14,
+      "gespeeld": 17,
+      "winst": 3,
+      "gelijk": 5,
+      "verlies": 9
+    },
+    {
+      "positie": 16,
       "team": "Sparta Rotterdam",
       "punten": 13,
       "gespeeld": 15,
       "winst": 3,
       "gelijk": 4,
       "verlies": 8
-    },
-    {
-      "positie": 16,
-      "team": "Telstar 1963",
-      "punten": 11,
-      "gespeeld": 16,
-      "winst": 2,
-      "gelijk": 5,
-      "verlies": 9
     },
     {
       "positie": 17,
@@ -664,11 +664,11 @@
       "positie": 18,
       "team": "Willem II Tilburg",
       "punten": 8,
-      "gespeeld": 16,
+      "gespeeld": 17,
       "winst": 1,
       "gelijk": 5,
-      "verlies": 10
+      "verlies": 11
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-18T17:55:26.615549+00:00"
+  "stand_bijgewerkt_op": "2026-12-18T20:05:25.515457+00:00"
 }

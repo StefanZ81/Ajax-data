@@ -38,17 +38,6 @@
       ]
     },
     {
-      "dag": 24,
-      "maand": 12,
-      "tegenstander": "Getafe Cf",
-      "zenders": [
-        {
-          "naam": "Ziggo Sport 1",
-          "logo": "/static/zenders/ziggo-sport-1.jpg"
-        }
-      ]
-    },
-    {
       "dag": 20,
       "maand": 12,
       "tegenstander": "Fc Utrecht (v)",

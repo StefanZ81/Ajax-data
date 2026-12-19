@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-19T16:35:24.511069+00:00",
+  "bijgewerkt_op": "2026-12-19T18:40:42.120067+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -546,14 +546,23 @@
     {
       "positie": 5,
       "team": "AZ",
-      "punten": 28,
+      "punten": 30,
       "gespeeld": 17,
-      "winst": 8,
-      "gelijk": 4,
+      "winst": 9,
+      "gelijk": 3,
       "verlies": 5
     },
     {
       "positie": 6,
+      "team": "Fortuna Sittard",
+      "punten": 27,
+      "gespeeld": 17,
+      "winst": 7,
+      "gelijk": 6,
+      "verlies": 4
+    },
+    {
+      "positie": 7,
       "team": "Feyenoord Rotterdam",
       "punten": 26,
       "gespeeld": 16,
@@ -562,25 +571,7 @@
       "verlies": 4
     },
     {
-      "positie": 7,
-      "team": "Fortuna Sittard",
-      "punten": 24,
-      "gespeeld": 16,
-      "winst": 6,
-      "gelijk": 6,
-      "verlies": 4
-    },
-    {
       "positie": 8,
-      "team": "SBV Excelsior",
-      "punten": 21,
-      "gespeeld": 16,
-      "winst": 6,
-      "gelijk": 3,
-      "verlies": 7
-    },
-    {
-      "positie": 9,
       "team": "FC Groningen",
       "punten": 20,
       "gespeeld": 16,
@@ -589,7 +580,7 @@
       "verlies": 6
     },
     {
-      "positie": 10,
+      "positie": 9,
       "team": "NEC",
       "punten": 20,
       "gespeeld": 16,
@@ -598,13 +589,22 @@
       "verlies": 6
     },
     {
-      "positie": 11,
+      "positie": 10,
       "team": "Go Ahead Eagles",
       "punten": 20,
       "gespeeld": 16,
       "winst": 5,
       "gelijk": 5,
       "verlies": 6
+    },
+    {
+      "positie": 11,
+      "team": "SBV Excelsior",
+      "punten": 20,
+      "gespeeld": 16,
+      "winst": 6,
+      "gelijk": 2,
+      "verlies": 8
     },
     {
       "positie": 12,
@@ -646,10 +646,10 @@
       "positie": 16,
       "team": "Sparta Rotterdam",
       "punten": 13,
-      "gespeeld": 15,
+      "gespeeld": 16,
       "winst": 3,
       "gelijk": 4,
-      "verlies": 8
+      "verlies": 9
     },
     {
       "positie": 17,
@@ -670,5 +670,5 @@
       "verlies": 11
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-19T16:35:24.511060+00:00"
+  "stand_bijgewerkt_op": "2026-12-19T18:40:42.120058+00:00"
 }

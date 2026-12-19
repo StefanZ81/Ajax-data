@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-19T18:40:42.120067+00:00",
+  "bijgewerkt_op": "2026-12-19T20:45:30.668522+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -528,10 +528,10 @@
     {
       "positie": 3,
       "team": "SC Heerenveen",
-      "punten": 33,
-      "gespeeld": 16,
+      "punten": 34,
+      "gespeeld": 17,
       "winst": 10,
-      "gelijk": 3,
+      "gelijk": 4,
       "verlies": 3
     },
     {
@@ -554,21 +554,21 @@
     },
     {
       "positie": 6,
-      "team": "Fortuna Sittard",
-      "punten": 27,
-      "gespeeld": 17,
-      "winst": 7,
-      "gelijk": 6,
-      "verlies": 4
-    },
-    {
-      "positie": 7,
       "team": "Feyenoord Rotterdam",
       "punten": 26,
       "gespeeld": 16,
       "winst": 7,
       "gelijk": 5,
       "verlies": 4
+    },
+    {
+      "positie": 7,
+      "team": "Fortuna Sittard",
+      "punten": 24,
+      "gespeeld": 17,
+      "winst": 6,
+      "gelijk": 6,
+      "verlies": 5
     },
     {
       "positie": 8,
@@ -618,10 +618,10 @@
     {
       "positie": 13,
       "team": "FC Utrecht",
-      "punten": 18,
-      "gespeeld": 16,
+      "punten": 19,
+      "gespeeld": 17,
       "winst": 5,
-      "gelijk": 3,
+      "gelijk": 4,
       "verlies": 8
     },
     {
@@ -635,20 +635,20 @@
     },
     {
       "positie": 15,
+      "team": "Sparta Rotterdam",
+      "punten": 16,
+      "gespeeld": 16,
+      "winst": 4,
+      "gelijk": 4,
+      "verlies": 8
+    },
+    {
+      "positie": 16,
       "team": "Telstar 1963",
       "punten": 14,
       "gespeeld": 17,
       "winst": 3,
       "gelijk": 5,
-      "verlies": 9
-    },
-    {
-      "positie": 16,
-      "team": "Sparta Rotterdam",
-      "punten": 13,
-      "gespeeld": 16,
-      "winst": 3,
-      "gelijk": 4,
       "verlies": 9
     },
     {
@@ -670,5 +670,5 @@
       "verlies": 11
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-19T18:40:42.120058+00:00"
+  "stand_bijgewerkt_op": "2026-12-19T20:45:30.668511+00:00"
 }

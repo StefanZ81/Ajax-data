@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-20T13:25:25.016726+00:00",
+  "bijgewerkt_op": "2026-12-20T15:25:25.572050+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -537,9 +537,9 @@
     {
       "positie": 4,
       "team": "FC Twente '65",
-      "punten": 30,
-      "gespeeld": 15,
-      "winst": 9,
+      "punten": 33,
+      "gespeeld": 16,
+      "winst": 10,
       "gelijk": 3,
       "verlies": 3
     },
@@ -556,10 +556,10 @@
       "positie": 6,
       "team": "Feyenoord Rotterdam",
       "punten": 26,
-      "gespeeld": 16,
+      "gespeeld": 17,
       "winst": 7,
       "gelijk": 5,
-      "verlies": 4
+      "verlies": 5
     },
     {
       "positie": 7,
@@ -582,9 +582,9 @@
     {
       "positie": 9,
       "team": "FC Groningen",
-      "punten": 20,
-      "gespeeld": 16,
-      "winst": 5,
+      "punten": 23,
+      "gespeeld": 17,
+      "winst": 6,
       "gelijk": 5,
       "verlies": 6
     },
@@ -610,10 +610,10 @@
       "positie": 12,
       "team": "SC Cambuur-Leeuwarden",
       "punten": 19,
-      "gespeeld": 16,
+      "gespeeld": 17,
       "winst": 5,
       "gelijk": 4,
-      "verlies": 7
+      "verlies": 8
     },
     {
       "positie": 13,
@@ -670,5 +670,5 @@
       "verlies": 11
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-20T13:25:25.016718+00:00"
+  "stand_bijgewerkt_op": "2026-12-20T15:25:25.572044+00:00"
 }

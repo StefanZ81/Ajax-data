@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-20T11:20:31.267571+00:00",
+  "bijgewerkt_op": "2026-12-20T13:25:25.016726+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -573,10 +573,10 @@
     {
       "positie": 8,
       "team": "NEC",
-      "punten": 21,
+      "punten": 23,
       "gespeeld": 17,
-      "winst": 5,
-      "gelijk": 6,
+      "winst": 6,
+      "gelijk": 5,
       "verlies": 6
     },
     {
@@ -654,11 +654,11 @@
     {
       "positie": 17,
       "team": "ADO Den Haag",
-      "punten": 11,
+      "punten": 10,
       "gespeeld": 16,
       "winst": 2,
-      "gelijk": 5,
-      "verlies": 9
+      "gelijk": 4,
+      "verlies": 10
     },
     {
       "positie": 18,
@@ -670,5 +670,5 @@
       "verlies": 11
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-20T11:20:31.267561+00:00"
+  "stand_bijgewerkt_op": "2026-12-20T13:25:25.016718+00:00"
 }

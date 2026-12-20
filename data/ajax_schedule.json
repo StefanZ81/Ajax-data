@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-20T16:15:30.884060+00:00",
+  "bijgewerkt_op": "2026-12-20T16:20:28.330653+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -297,9 +297,12 @@
       "thuis": "Go Ahead Eagles",
       "uit": "AFC Ajax",
       "kickoff": "2026-12-20T15:45:00+00:00",
-      "status": "gepland",
+      "status": "live",
       "rust": null,
-      "eind": null
+      "eind": {
+        "thuis": 0,
+        "uit": 0
+      }
     },
     {
       "id": 558789,

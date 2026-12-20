@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-20T09:15:47.811004+00:00",
+  "bijgewerkt_op": "2026-12-20T11:20:31.267571+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -572,16 +572,16 @@
     },
     {
       "positie": 8,
-      "team": "FC Groningen",
-      "punten": 20,
-      "gespeeld": 16,
+      "team": "NEC",
+      "punten": 21,
+      "gespeeld": 17,
       "winst": 5,
-      "gelijk": 5,
+      "gelijk": 6,
       "verlies": 6
     },
     {
       "positie": 9,
-      "team": "NEC",
+      "team": "FC Groningen",
       "punten": 20,
       "gespeeld": 16,
       "winst": 5,
@@ -654,10 +654,10 @@
     {
       "positie": 17,
       "team": "ADO Den Haag",
-      "punten": 10,
-      "gespeeld": 15,
+      "punten": 11,
+      "gespeeld": 16,
       "winst": 2,
-      "gelijk": 4,
+      "gelijk": 5,
       "verlies": 9
     },
     {
@@ -670,5 +670,5 @@
       "verlies": 11
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-20T09:15:47.810996+00:00"
+  "stand_bijgewerkt_op": "2026-12-20T11:20:31.267561+00:00"
 }

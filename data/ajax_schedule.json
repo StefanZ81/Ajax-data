@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-20T19:50:45.249698+00:00",
+  "bijgewerkt_op": "2026-12-20T21:55:25.386905+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -516,10 +516,10 @@
     {
       "positie": 1,
       "team": "PSV",
-      "punten": 39,
+      "punten": 41,
       "gespeeld": 17,
-      "winst": 12,
-      "gelijk": 3,
+      "winst": 13,
+      "gelijk": 2,
       "verlies": 2
     },
     {
@@ -633,11 +633,11 @@
     {
       "positie": 14,
       "team": "PEC Zwolle",
-      "punten": 18,
+      "punten": 17,
       "gespeeld": 17,
       "winst": 4,
-      "gelijk": 6,
-      "verlies": 7
+      "gelijk": 5,
+      "verlies": 8
     },
     {
       "positie": 15,
@@ -676,5 +676,5 @@
       "verlies": 11
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-20T19:50:45.249691+00:00"
+  "stand_bijgewerkt_op": "2026-12-20T21:55:25.386898+00:00"
 }

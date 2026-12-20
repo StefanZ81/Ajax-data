@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "2026-12-20T17:45:29.730713+00:00",
+  "bijgewerkt_op": "2026-12-20T17:50:31.754571+00:00",
   "wedstrijden": [
     {
       "id": 558221,
@@ -297,7 +297,7 @@
       "thuis": "Go Ahead Eagles",
       "uit": "AFC Ajax",
       "kickoff": "2026-12-20T15:45:00+00:00",
-      "status": "live",
+      "status": "afgelopen",
       "rust": {
         "thuis": 0,
         "uit": 0
@@ -525,10 +525,10 @@
     {
       "positie": 2,
       "team": "AFC Ajax",
-      "punten": 35,
-      "gespeeld": 16,
+      "punten": 36,
+      "gespeeld": 17,
       "winst": 10,
-      "gelijk": 5,
+      "gelijk": 6,
       "verlies": 1
     },
     {
@@ -597,10 +597,10 @@
     {
       "positie": 10,
       "team": "Go Ahead Eagles",
-      "punten": 20,
-      "gespeeld": 16,
+      "punten": 21,
+      "gespeeld": 17,
       "winst": 5,
-      "gelijk": 5,
+      "gelijk": 6,
       "verlies": 6
     },
     {
@@ -676,5 +676,5 @@
       "verlies": 11
     }
   ],
-  "stand_bijgewerkt_op": "2026-12-20T15:25:25.572044+00:00"
+  "stand_bijgewerkt_op": "2026-12-20T17:50:31.754560+00:00"
 }

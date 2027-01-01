@@ -1,6 +1,11 @@
 {
-  "bijgewerkt_op": "2027-01-01T15:00:45.143777+00:00",
+  "bijgewerkt_op": "2027-01-01T15:30:34.716190+00:00",
   "artikelen": [
+    {
+      "titel": "Letschert analyseert vermeend Ajax-doelwit: 'Die jongen kunnen ze goed gebruiken'",
+      "link": "https://www.voetbalprimeur.nl/videos/2176120/donedeal-over-ajax-target-pellegrini.html",
+      "gepubliceerd_op": "2027-01-01T15:28:00+00:00"
+    },
     {
       "titel": "'Als Ajax hen weet te behouden, kan het elk jaar meedoen om het kampioenschap'",
       "link": "https://www.voetbalprimeur.nl/nieuws/2176070/maduro-beoordeelt-jordi-cruijff-bij-ajax.html",
@@ -20,11 +25,6 @@
       "titel": "'Míchel wil daar ook wel versterking bij Ajax, maar dat ligt minder voor de hand'",
       "link": "https://www.voetbalprimeur.nl/nieuws/2175989/vi-ziet-belangrijkste-uitdaging-cruijff-bij-ajax-clubs-azen-op-ouazane.html",
       "gepubliceerd_op": "2027-01-01T08:24:00+00:00"
-    },
-    {
-      "titel": "Letschert ziet andere Ajax-prioriteit dan Noa Lang: 'Zou ik interessanter vinden'",
-      "link": "https://www.voetbalprimeur.nl/videos/2175828/letschert-ziet-andere-prioriteit-voor-ajax-dan-noa-lang.html",
-      "gepubliceerd_op": "2026-12-31T19:40:00+00:00"
     }
   ]
 }

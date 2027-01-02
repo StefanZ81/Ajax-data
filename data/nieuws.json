@@ -1,6 +1,11 @@
 {
-  "bijgewerkt_op": "2027-01-02T06:30:39.454610+00:00",
+  "bijgewerkt_op": "2027-01-02T07:01:04.010102+00:00",
   "artikelen": [
+    {
+      "titel": "'Ik heb geen plan om er snel tussenuit te knijpen bij Ajax, maar als ik faal...'",
+      "link": "https://www.voetbalprimeur.nl/nieuws/2176207/cruijff-spreekt-zich-uit-over-eigen-toekomst-bij-ajax.html",
+      "gepubliceerd_op": "2027-01-02T07:00:13+00:00"
+    },
     {
       "titel": "'Ajax meldt zich bij Ernest Poku, maar is afhankelijk van Besiktas én Leverkusen'",
       "link": "https://www.voetbalprimeur.nl/nieuws/2176198/ajax-meldt-zich-bij-de-entourage-van-besiktas-huurling-ernest-poku.html",
@@ -20,11 +25,6 @@
       "titel": "'Ajax geeft gas voor 'ongeduldige' Noa Lang en wil huren mét optie tot koop'",
       "link": "https://www.voetbalprimeur.nl/nieuws/2176158/ajax-geeft-gas-voor-ongeduldige-noa-lang-van-napoli.html",
       "gepubliceerd_op": "2027-01-01T18:48:31+00:00"
-    },
-    {
-      "titel": "'Ajax overweegt verhuurperiode af te breken, FC Volendam komt in beeld'",
-      "link": "https://www.voetbalprimeur.nl/nieuws/2176148/ajax-overweegt-verhuurperiode-rijkhoff-bij-andorra-af-te-breken.html",
-      "gepubliceerd_op": "2027-01-01T19:44:21+00:00"
     }
   ]
 }
